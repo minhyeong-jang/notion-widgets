@@ -1,0 +1,42 @@
+/**
+ * Curated word list for the "memorable" passphrase variant.
+ * Short, common, unambiguous English words (easy to read and type).
+ * ~256 words → ~8 bits of entropy per word.
+ */
+export const WORDS: string[] = [
+  "able", "acid", "aqua", "arch", "army", "atom", "aura", "away",
+  "bake", "bald", "band", "bank", "bare", "barn", "base", "bath",
+  "beam", "bean", "bear", "beat", "bell", "belt", "bend", "best",
+  "bike", "bird", "blue", "boat", "bold", "bolt", "bone", "book",
+  "boom", "boot", "boss", "both", "bowl", "brave", "bread", "brick",
+  "brush", "cabin", "cable", "cake", "calm", "camp", "cane", "card",
+  "care", "cart", "case", "cash", "cave", "cell", "chain", "chair",
+  "chalk", "charm", "chase", "chess", "chief", "city", "clam", "claw",
+  "clay", "clean", "clear", "cliff", "cloud", "clover", "coal", "coast",
+  "coat", "coin", "cold", "comet", "cook", "cool", "copper", "coral",
+  "cork", "corn", "cosy", "crane", "crisp", "crow", "cube", "curl",
+  "dawn", "deer", "delta", "desk", "dial", "disk", "dock", "dome",
+  "door", "dove", "draft", "drum", "dune", "dusk", "eagle", "earth",
+  "east", "echo", "edge", "elbow", "ember", "fable", "face", "fair",
+  "falcon", "farm", "fawn", "fern", "film", "fire", "fish", "flag",
+  "flame", "flask", "fleet", "flint", "flock", "flour", "flute", "foam",
+  "fold", "fork", "fort", "fox", "frog", "frost", "fuel", "gate",
+  "gear", "gem", "gift", "glade", "glass", "glen", "globe", "glow",
+  "goat", "gold", "grain", "grape", "grass", "grove", "gulf", "hall",
+  "harbor", "hawk", "hazel", "heart", "hedge", "herb", "hill", "hive",
+  "honey", "hood", "horn", "ivory", "jade", "jazz", "jet", "kayak",
+  "keen", "kelp", "kite", "knot", "lake", "lamp", "lane", "lark",
+  "leaf", "ledge", "lemon", "lily", "lime", "lion", "loaf", "loft",
+  "lotus", "lunar", "lynx", "maple", "marble", "mars", "mask", "meadow",
+  "mint", "mist", "moon", "moss", "moth", "nest", "nook", "north",
+  "oak", "oasis", "ocean", "olive", "onyx", "opal", "orbit", "otter",
+  "owl", "palm", "panda", "paper", "peach", "pearl", "pebble", "petal",
+  "pine", "plum", "pond", "pony", "prism", "quartz", "quill", "quiet",
+  "raft", "rain", "raven", "reed", "reef", "ridge", "river", "robin",
+  "rock", "rose", "ruby", "rust", "sage", "sail", "salt", "sand",
+  "scout", "seal", "shell", "shore", "silk", "sky", "slate", "sloth",
+  "snow", "solar", "spark", "spice", "spire", "stone", "storm", "stream",
+  "sun", "swan", "tide", "tiger", "topaz", "torch", "tulip", "vale",
+  "vine", "violet", "vista", "wave", "whale", "wheat", "wind", "wolf",
+  "wood", "wren", "zest", "zone",
+];
